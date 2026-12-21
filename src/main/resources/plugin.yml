@@ -1,0 +1,14 @@
+name: Upgrader
+version: 1.0.0
+main: com.example.upgrader.UpgraderPlugin
+api-version: '1.21'
+description: Апгрейдер предметів з ціною для кожного предмета
+commands:
+  upgrader:
+    description: Апгрейдер
+    usage: /upgrader <open|give|reload|price>
+permissions:
+  upgrader.use:
+    default: true
+  upgrader.admin:
+    default: op

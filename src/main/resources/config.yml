@@ -1,0 +1,21 @@
+# Шанс успіху = house-edge * (ціна того, що віддаєш) / (ціна того, що хочеш),
+# обмежений між min-chance і max-chance.
+house-edge: 0.95
+min-chance: 0.01
+max-chance: 0.95
+# Тривалість анімації (20 тіків = 1 секунда)
+spin-ticks: 40
+# Скільки предметів-цілей можна замовити за раз
+max-target-count: 64
+# Ліміт спроб на гравця за вікно (0 = без ліміту)
+attempt-limit: 0
+attempt-window-seconds: 60
+# Множник усіх цін
+global-multiplier: 1.0
+# Свої ціни: MATERIAL: ціна (перекривають автоматичні)
+value-overrides:
+  DIAMOND: 100
+  NETHERITE_INGOT: 700
+# Предмети, які не можна ні віддавати, ні вибирати
+blacklist:
+  - BEDROCK
